@@ -1,0 +1,34 @@
+{
+  "format": "infinite-canvas-call-scripts",
+  "version": 3,
+  "scripts": [
+    {
+      "id": "muse4ai-image-local",
+      "name": "Muse4AI 文生图",
+      "description": "Muse4AI 本机任务接口；文字生图，单次一张，不支持参考图或设置画幅。",
+      "capability": "image",
+      "source": "scripts/muse4ai-image-local/main.js"
+    },
+    {
+      "id": "muse4ai-unified-image",
+      "name": "Muse4AI 图片",
+      "description": "文生图和参考图生图；每次一张，画幅与分辨率由 Muse 决定。",
+      "capability": "image",
+      "source": "scripts/muse4ai-unified-image/main.js"
+    },
+    {
+      "id": "muse4ai-unified-video",
+      "name": "Muse4AI 视频",
+      "description": "文生视频和参考图生视频；时长、画幅、分辨率、声音和水印由 Muse 决定。",
+      "capability": "video",
+      "source": "scripts/muse4ai-unified-video/main.js"
+    },
+    {
+      "id": "muse4ai-unified-text",
+      "name": "Muse4AI 文本",
+      "description": "普通文本生成；不支持画布智能体工具操作或文本附件。",
+      "capability": "text",
+      "source": "scripts/muse4ai-unified-text/main.js"
+    }
+  ]
+}
